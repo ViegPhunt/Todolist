@@ -1,0 +1,7 @@
+<resources>
+    <color name="startup_background">#FFFFFF</color>
+    <color name="startup_tick">#000000</color>
+    <style name="Theme.Todo.Starting" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/startup_background</item>
+    </style>
+</resources>

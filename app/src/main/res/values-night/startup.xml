@@ -1,0 +1,4 @@
+<resources>
+    <color name="startup_background">#000000</color>
+    <color name="startup_tick">#FFFFFF</color>
+</resources>

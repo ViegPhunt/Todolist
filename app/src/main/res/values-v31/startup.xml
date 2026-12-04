@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Todo.Starting" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/startup_background</item>
+        <item name="android:windowSplashScreenBackground">@color/startup_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_startup_tick</item>
+    </style>
+</resources>
